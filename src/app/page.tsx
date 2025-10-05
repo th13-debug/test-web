@@ -7,6 +7,12 @@ export default function Home() {
         <div className="here">
           Chancho!, por aqui
         </div>
+        <div className="Ximena">
+          La china fea leera esto
+        </div>
+        <div className="mama">
+          La vieja no vera esto
+        </div>
         <Image
           className="dark:invert"
           src="/next.svg"
